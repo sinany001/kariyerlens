@@ -23,7 +23,7 @@ Everything works in **Turkish and English**: CVs, postings, the interface and th
 | System design document | [`docs/system-design.md`](docs/system-design.md) |
 | Evaluation report (64 labelled CV–posting pairs, TR/EN) | [`evaluation/README.md`](evaluation/README.md) |
 | Example analysis results | [`evaluation/results/examples/`](evaluation/results/examples/) |
-| Automated tests (32) | `backend/tests/` |
+| Automated tests (38) | `backend/tests/` |
 | Final presentation (14 slides) | Slides deck, with sources in [`docs/presentation/`](docs/presentation/) |
 
 **Headline results:**
@@ -113,7 +113,7 @@ cd backend
 .venv/bin/python -m pytest -q
 ```
 
-32 tests cover:
+38 tests cover:
 - TR/EN parsing;
 - skill-extraction edge cases: Java vs JavaScript, C vs C++, "go" as a verb, plurals, links;
 - date-range merging and required/preferred detection;

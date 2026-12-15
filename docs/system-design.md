@@ -345,7 +345,7 @@ flowchart LR
 | API | Full flow, authentication, ownership isolation, login, file rejection, re-parsing of stored CVs | `tests/test_api.py` |
 | Evaluation | 64 labelled pairs: skill-extraction precision and recall, Spearman ρ, top-1 accuracy, cross-language score difference | `evaluation/` |
 
-All 32 tests pass on SQLite and PostgreSQL. The end-to-end flow was also checked manually in the browser, at desktop and mobile widths.
+All 38 tests pass on SQLite and PostgreSQL. The end-to-end flow was also checked manually in the browser, at desktop and mobile widths.
 
 ## 11. Development process
 
@@ -358,7 +358,7 @@ The project followed the incremental plan from the proposal:
 | 3. CV upload and text extraction | `document.py`, upload endpoint, drag-and-drop UI |
 | 4. CV analysis and job matching | `cv_parser.py`, `job_parser.py`, `matcher.py` |
 | 5. Skill-gap analysis and AI recommendations | `recommender.py` (rules and LLM) |
-| 6. Dashboard, TR/EN support, testing the MVP | React app, i18n, 32 tests, evaluation report |
+| 6. Dashboard, TR/EN support, testing the MVP | React app, i18n, 38 tests, evaluation report |
 
 Source control is Git. Each stage was verified by tests, and the matching was improved in response to the evaluation results; the before and after figures are in `evaluation/README.md`.
 
