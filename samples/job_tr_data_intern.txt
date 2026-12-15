@@ -1,0 +1,16 @@
+Veri Bilimi Stajyeri — Anadolu Finans
+
+İş Tanımı
+Veri ekibimizde müşteri davranışı analizi ve tahmin modelleri üzerinde çalışacak stajyer arıyoruz.
+
+Aranan Nitelikler
+- Bilgisayar Mühendisliği, İstatistik, Matematik veya Endüstri Mühendisliği bölümlerinde okuyan
+- Python ve pandas ile veri analizi deneyimi
+- Makine öğrenmesi temelleri (scikit-learn)
+- SQL bilgisi
+- İyi derecede İngilizce
+
+Tercih Sebepleri
+- Power BI veya Tableau ile veri görselleştirme deneyimi
+- Derin öğrenme (PyTorch veya TensorFlow) bilgisi
+- Git kullanımı

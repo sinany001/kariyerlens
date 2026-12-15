@@ -1,0 +1,14 @@
+Junior Backend Developer — CloudNest
+
+Requirements
+- 1+ years of experience building backend services
+- Strong Java and Spring Boot skills
+- Experience with PostgreSQL and database design
+- REST API design
+- Docker and CI/CD pipelines
+- Unit testing (JUnit)
+
+Preferred
+- Kubernetes
+- AWS
+- Microservices architecture

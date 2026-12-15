@@ -1,0 +1,28 @@
+Ayşe Demir
+Bilgisayar Mühendisliği Öğrencisi
+ayse.demir@example.com | +90 555 123 45 67 | github.com/aysedemir | linkedin.com/in/aysedemir
+
+Hakkımda
+Web geliştirme ve veri analizine ilgi duyan 3. sınıf bilgisayar mühendisliği öğrencisiyim.
+
+Eğitim
+Üsküdar Üniversitesi — Bilgisayar Mühendisliği (Lisans), 2022 - 2026
+Not ortalaması: 3.21/4.00
+
+Deneyim
+Yazılım Stajyeri — ABC Teknoloji, 07/2025 - 09/2025
+- React ve TypeScript ile müşteri paneli için 4 yeni ekran geliştirdim.
+- REST API entegrasyonlarını yaptım ve sayfa yükleme süresini %25 azalttım.
+- Git ile takım çalışması ve kod incelemelerine katıldım.
+
+Projeler
+Kampüs Etkinlik Uygulaması
+- Node.js, Express ve MongoDB kullanarak etkinlik kayıt sistemi geliştirdim; 300+ öğrenci kullandı.
+Film Öneri Sistemi
+- Python, pandas ve scikit-learn ile basit bir öneri modeli oluşturdum.
+
+Beceriler
+JavaScript, TypeScript, React, HTML, CSS, Python, SQL, Git, Docker
+
+Yabancı Diller
+İngilizce (B2)

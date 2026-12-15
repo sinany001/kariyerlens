@@ -1,0 +1,21 @@
+Frontend Developer Intern — BrightApps
+
+About us
+BrightApps builds mobile and web products for retail customers.
+
+Responsibilities
+- Develop user interfaces for our customer dashboard.
+- Collaborate with designers and backend engineers.
+
+Requirements
+- Currently enrolled in Computer Engineering, Software Engineering or a related field
+- Solid knowledge of JavaScript, HTML and CSS
+- Experience with React
+- Familiarity with REST APIs
+- Git version control
+- Good English communication skills
+
+Nice to have
+- TypeScript
+- Unit testing with Jest
+- Figma / UI/UX design basics

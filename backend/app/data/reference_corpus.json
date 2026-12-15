@@ -1,0 +1,20 @@
+[
+  "Software Engineer Intern. Requirements: studying computer science or a related field, Python or Java, data structures and algorithms, Git. Nice to have: cloud experience.",
+  "Frontend Developer. We are looking for a developer with experience in React, TypeScript, HTML, CSS and REST APIs. Experience with testing and Figma is a plus.",
+  "Backend Developer. Responsibilities include designing REST APIs and microservices. Requirements: Java, Spring Boot, PostgreSQL, Docker, Kubernetes, CI/CD.",
+  "Data Analyst Intern. Requirements: SQL, Excel, Python with pandas, data visualization with Power BI or Tableau, strong analytical thinking and communication skills.",
+  "Machine Learning Engineer. Experience with Python, PyTorch or TensorFlow, deep learning, NLP, model deployment and MLOps. Master's degree preferred.",
+  "Mobile Developer. Requirements: Kotlin for Android or Swift for iOS, Flutter is a plus, REST API integration, Git, teamwork.",
+  "DevOps Engineer. Linux, bash scripting, Docker, Kubernetes, AWS or Azure, CI/CD pipelines with Jenkins or GitHub Actions, monitoring.",
+  "Cyber Security Intern. Networking fundamentals, TCP/IP, Linux, OWASP Top 10, penetration testing tools, good English.",
+  "Yazılım Geliştirici Stajyer. Aranan nitelikler: Bilgisayar veya Yazılım Mühendisliği öğrencisi, C# ve .NET bilgisi, SQL Server, nesne yönelimli programlama, takım çalışmasına yatkın.",
+  "Frontend Geliştirici. React veya Angular ile deneyim, JavaScript, HTML, CSS bilgisi, REST API entegrasyonu, Git kullanımı. TypeScript bilgisi tercih sebebidir.",
+  "Veri Analisti. SQL ve Python ile veri analizi deneyimi, Power BI ile raporlama, istatistik bilgisi, iyi derecede İngilizce, analitik düşünme yeteneği.",
+  "Backend Geliştirici. Java veya Go ile en az 2 yıl deneyim, mikroservis mimarisi, PostgreSQL, Redis, Docker ve Kubernetes bilgisi. Bulut deneyimi artıdır.",
+  "Yapay Zeka Stajyeri. Makine öğrenmesi ve derin öğrenme temelleri, Python, PyTorch, doğal dil işleme projelerinde deneyim tercih sebebidir.",
+  "Gömülü Yazılım Mühendisi. C ve C++ bilgisi, mikrodenetleyiciler, STM32, Linux, elektronik veya bilgisayar mühendisliği mezunu.",
+  "QA Test Stajyeri. Yazılım test süreçleri, test otomasyonu, Selenium, birim testleri, Agile/Scrum ortamında çalışma, Jira kullanımı.",
+  "Junior Full Stack Developer. Node.js, Express, MongoDB, React, REST APIs, Git, Agile teamwork. Experience with AWS is an advantage.",
+  "Graduate Data Scientist. Statistics, machine learning with scikit-learn, Python, SQL, big data with Spark, communication of insights to stakeholders.",
+  "Product Design Intern. UI/UX design, Figma prototyping, user research, collaboration with frontend developers, presentation skills."
+]

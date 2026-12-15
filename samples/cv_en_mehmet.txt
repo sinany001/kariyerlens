@@ -1,0 +1,19 @@
+Mehmet Kaya
+Software Engineering Student
+mehmet.kaya@example.com | github.com/mehmetkaya
+
+Education
+Uskudar University — B.Sc. Software Engineering, 2023 - 2027
+GPA: 2.95/4.00
+
+Projects
+Library Management System
+- Built a desktop application in Java with a MySQL database for a course project.
+Personal Portfolio Website
+- Designed a responsive site with HTML and CSS.
+
+Skills
+Java, C++, Python, MySQL, HTML, CSS, Linux, Problem solving, Teamwork
+
+Languages
+Turkish (native), English (B1)
