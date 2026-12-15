@@ -1,0 +1,19 @@
+{
+  "v": 5,
+  "createdOnFiles": { "v": 1, "at": "2026-12-15T18:30:00Z" },
+  "lists": "css",
+  "format": { "v": 1, "shared": ["project/deck.css"] },
+  "title": "KariyerLens — Final Presentation",
+  "order": ["cover", "problem", "solution", "demo", "pipeline", "score", "bilingual", "architecture", "evaluation", "metrics", "learned", "market", "roadmap", "closing"],
+  "sections": {
+    "s1": { "description": "The problem students face and what KariyerLens does about it", "start": "cover" },
+    "s2": { "description": "How the analysis works: pipeline, explainable score, bilingual matching, architecture", "start": "pipeline" },
+    "s3": { "description": "Evidence: evaluation on 64 labelled CV–posting pairs and what it taught us", "start": "evaluation" },
+    "s4": { "description": "Startup angle, limitations and next steps", "start": "market" }
+  },
+  "faces": {
+    "space-grotesk": { "family": "Space Grotesk", "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap" },
+    "inter": { "family": "Inter", "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap" }
+  },
+  "designSystems": []
+}

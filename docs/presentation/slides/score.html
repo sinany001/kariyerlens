@@ -1,0 +1,20 @@
+<section id="score">
+<div class="head">
+<p class="eyebrow">Explainable score</p>
+<h2>Five weighted components, each with its own reason</h2>
+</div>
+<div class="weights">
+<div class="wrow rise" style="--i:0"><p class="wname">Required skills</p><p class="wval">45</p><div class="wbar" style="width:450px"></div><p class="wdesc">share found, weighted by evidence</p></div>
+<div class="wrow rise" style="--i:1"><p class="wname">Content similarity</p><p class="wval">20</p><div class="wbar" style="width:200px"></div><p class="wdesc">TF-IDF cosine, CV vs. posting</p></div>
+<div class="wrow rise" style="--i:2"><p class="wname">Preferred skills</p><p class="wval">15</p><div class="wbar" style="width:150px"></div><p class="wdesc">“nice to have” coverage</p></div>
+<div class="wrow rise" style="--i:3"><p class="wname">Experience</p><p class="wval">10</p><div class="wbar" style="width:100px"></div><p class="wdesc">months vs. required years; projects count for entry level</p></div>
+<div class="wrow rise" style="--i:4"><p class="wname">Education</p><p class="wval">10</p><div class="wbar" style="width:100px"></div><p class="wdesc">field match, TR and EN department names grouped</p></div>
+</div>
+<div class="row" style="gap:24px">
+<p class="pill" style="color:#0E8A5F; background:#DDF3EA">75+ strong</p>
+<p class="pill" style="color:#3730A3; background:#E3E2FC">55+ good</p>
+<p class="pill" style="color:#92400E; background:#FBEBD3">35+ partial</p>
+<p class="pill" style="color:#9B2C22; background:#F8E0DD">below 35 low</p>
+</div>
+<aside>Deterministic: the same CV and posting always give the same score. The weights were fixed before evaluation. If a posting lists no nice-to-have skills, their 15 points move to required skills, so nobody is penalised for what wasn’t asked.</aside>
+</section>

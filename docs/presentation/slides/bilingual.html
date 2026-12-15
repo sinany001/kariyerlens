@@ -1,0 +1,28 @@
+<section id="bilingual" class="dark">
+<div class="head">
+<p class="eyebrow">Bilingual by design</p>
+<h2 style="color:#F7F7FB">A Turkish CV and an English posting are compared fairly</h2>
+</div>
+<div class="grid-2" style="gap:72px; align-items:start">
+<div style="display:flex; flex-direction:column; gap:28px">
+<ul class="clean">
+<li><b style="color:#F7F7FB">Folding:</b> ç→c, ğ→g, ı/İ→i … so <i>Öğrenmesi</i> = <i>ogrenmesi</i>, and the Turkish dotted-I problem disappears.</li>
+<li><b style="color:#F7F7FB">One taxonomy, two languages:</b> <i>makine öğrenmesi</i> and <i>machine learning</i> map to the same skill; Turkish suffixes (<i>Python’da</i>, <i>veritabanları</i>) still match.</li>
+<li><b style="color:#F7F7FB">Hybrid similarity:</b> full-text TF-IDF plus language-independent skill tokens, with IDF learned from 18 TR/EN reference postings.</li>
+</ul>
+</div>
+<div style="display:flex; flex-direction:column; gap:36px">
+<p class="small" style="color:#C9CCE8">Same CV or posting in TR vs. EN — score difference (16 pairs)</p>
+<div class="stat">
+<p class="label" style="color:#C9CCE8">Largest gap</p>
+<div class="ba"><p class="before" style="color:#C9CCE8">16 pts</p><x-shape kind="arrow-right" style="width:44px; height:26px; background:#C9CCE8"></x-shape><p class="after" style="color:#4ADE9B">4 pts</p></div>
+</div>
+<div class="stat">
+<p class="label" style="color:#C9CCE8">Mean gap</p>
+<div class="ba"><p class="before" style="color:#C9CCE8">6.9 pts</p><x-shape kind="arrow-right" style="width:44px; height:26px; background:#C9CCE8"></x-shape><p class="after" style="color:#4ADE9B">1.5 pts</p></div>
+</div>
+<p class="small" style="color:#C9CCE8">Before → after adding the skill-token term.</p>
+</div>
+</div>
+<aside>This was the main technical challenge. Plain TF-IDF can’t see that “uygulama” and “application” are the same, so a Turkish CV lost up to 16 points against an English posting. Adding a second similarity over canonical skill tokens fixed it: the same content now scores within 4 points in either language, and a test keeps it that way.</aside>
+</section>

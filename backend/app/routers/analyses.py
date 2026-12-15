@@ -7,6 +7,8 @@ from ..auth import current_user
 from ..database import get_db
 from ..models import CV, Analysis, JobDescription, User
 from ..schemas import AnalysisIn, AnalysisOut, AnalysisSummary
+from ..services.cv_parser import parse_cv
+from ..services.job_parser import parse_job
 from ..services.matcher import match
 from ..services.recommender import recommend
 from ..services.skills import skill_dict
@@ -19,6 +21,9 @@ def _summary_fields(a: Analysis) -> dict:
 
 
 def run_analysis(cv: CV, job: JobDescription, lang: str, use_llm: bool) -> tuple[dict, str]:
+    # Re-parse from the stored text so CVs and postings saved before a parser improvement benefit from it.
+    cv.parsed = parse_cv(cv.raw_text)
+    job.parsed = parse_job(job.raw_text)
     result = match(cv.parsed, cv.raw_text, job.parsed, job.raw_text, lang)
     advice, source = recommend(cv.raw_text, job.raw_text, cv.parsed, job.parsed, result, lang, use_llm)
     result |= advice

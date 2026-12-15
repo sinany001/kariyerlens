@@ -1,0 +1,39 @@
+<section id="pipeline">
+<div class="head">
+<p class="eyebrow">How it works</p>
+<h2>From a PDF to a plan in five steps</h2>
+</div>
+<div class="steps">
+<div class="step rise" style="--i:0">
+<p class="n">01</p>
+<h3>Extract</h3>
+<p>Text from PDF, DOCX or TXT. Language detected (TR / EN).</p>
+</div>
+<div class="arrow-gap"><x-shape kind="arrow-right"></x-shape></div>
+<div class="step rise" style="--i:1">
+<p class="n">02</p>
+<h3>Parse the CV</h3>
+<p>Sections, education, GPA, months of experience, 77-skill bilingual taxonomy.</p>
+</div>
+<div class="arrow-gap"><x-shape kind="arrow-right"></x-shape></div>
+<div class="step rise" style="--i:2">
+<p class="n">03</p>
+<h3>Parse the posting</h3>
+<p>Required vs. nice-to-have skills, minimum years, fields of study.</p>
+</div>
+<div class="arrow-gap"><x-shape kind="arrow-right"></x-shape></div>
+<div class="step rise" style="--i:3">
+<p class="n">04</p>
+<h3>Match</h3>
+<p>Skill coverage with evidence levels + TF-IDF cosine similarity.</p>
+</div>
+<div class="arrow-gap"><x-shape kind="arrow-right"></x-shape></div>
+<div class="step rise" style="--i:4">
+<p class="n">05</p>
+<h3>Advise</h3>
+<p>Rule engine always; an LLM personalises when enabled.</p>
+</div>
+</div>
+<p class="footer-note">Evidence levels: a skill used in a project counts fully; one only listed under “Skills” counts 60%; one implied by a related tool (React → JavaScript) counts partially.</p>
+<aside>The key idea is evidence, not keywords: listing Python is weaker than having built something with Python. The LLM is optional and never touches the score — if it fails, the rule-based advice is shown and the page says which engine produced it.</aside>
+</section>

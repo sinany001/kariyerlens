@@ -156,6 +156,8 @@ erDiagram
 
 Deleting a user, CV or posting cascades to its analyses.
 
+**Re-parsing at analysis time.** Every analysis re-parses the stored text of the CV and the posting, and saves the result. CVs uploaded before a parser improvement therefore benefit from it automatically.
+
 - **Why JSON columns:** parsed profiles and results are documents that are read and written as a whole and never queried field by field, so JSON keeps the schema small and lets the analysis format evolve without migrations.
 - **Why the uploaded file is not kept:** only the extracted text is stored. This reduces storage and privacy exposure.
 
@@ -340,10 +342,10 @@ flowchart LR
 | Unit | Folding, language detection, skill-alias edge cases, sections, date-range merging, evidence levels, CV quality metrics, required vs. preferred detection, PDF/DOCX extraction | `tests/test_parsing.py` |
 | Algorithm | Score equals the sum of its components, ranking sanity, cross-language consistency, disjoint gap lists, output language, recommendations and roadmap rules | `tests/test_matching.py` |
 | LLM integration | Request shape, full CV sent, fallback on refusal, truncated or invalid output, HTTP and network errors, incomplete configuration (simulated endpoint) | `tests/test_llm.py` |
-| API | Full flow, authentication, ownership isolation, login, file rejection | `tests/test_api.py` |
+| API | Full flow, authentication, ownership isolation, login, file rejection, re-parsing of stored CVs | `tests/test_api.py` |
 | Evaluation | 64 labelled pairs: skill-extraction precision and recall, Spearman ρ, top-1 accuracy, cross-language score difference | `evaluation/` |
 
-All 31 tests pass on SQLite and PostgreSQL. The end-to-end flow was also checked manually in the browser, at desktop and mobile widths.
+All 32 tests pass on SQLite and PostgreSQL. The end-to-end flow was also checked manually in the browser, at desktop and mobile widths.
 
 ## 11. Development process
 
@@ -356,7 +358,7 @@ The project followed the incremental plan from the proposal:
 | 3. CV upload and text extraction | `document.py`, upload endpoint, drag-and-drop UI |
 | 4. CV analysis and job matching | `cv_parser.py`, `job_parser.py`, `matcher.py` |
 | 5. Skill-gap analysis and AI recommendations | `recommender.py` (rules and LLM) |
-| 6. Dashboard, TR/EN support, testing the MVP | React app, i18n, 31 tests, evaluation report |
+| 6. Dashboard, TR/EN support, testing the MVP | React app, i18n, 32 tests, evaluation report |
 
 Source control is Git. Each stage was verified by tests, and the matching was improved in response to the evaluation results; the before and after figures are in `evaluation/README.md`.
 

@@ -69,3 +69,19 @@ def test_rejects_unsupported_file(client):
     h = _auth(client, "d@example.com")
     r = client.post("/api/cvs", headers=h, files={"file": ("cv.png", b"\x89PNG....", "image/png")})
     assert r.status_code == 422
+
+
+def test_analysis_uses_current_parser_for_stored_cvs(client):
+    from app.database import SessionLocal
+    from app.models import CV
+
+    h = _auth(client, "e@example.com")
+    cv_id = client.post("/api/cvs", headers=h, files={"file": ("cv.txt", (SAMPLES / "cv_tr_ayse.txt").read_bytes())}).json()["id"]
+    job_id = client.post("/api/jobs", headers=h, json={"title": "FE", "text": (SAMPLES / "job_en_frontend_intern.txt").read_text()}).json()["id"]
+    with SessionLocal() as db:  # simulate a CV stored by an older parser version
+        cv = db.get(CV, cv_id)
+        cv.parsed = {**cv.parsed, "skills": {}}
+        db.commit()
+    r = client.post("/api/analyses", headers=h, json={"cv_id": cv_id, "job_id": job_id})
+    assert r.json()["result"]["skills"]["matched"]
+    assert client.get(f"/api/cvs/{cv_id}", headers=h).json()["parsed"]["skills"]

@@ -1,0 +1,37 @@
+<section id="architecture">
+<div class="head">
+<p class="eyebrow">Architecture</p>
+<h2>Three tiers, one command to run</h2>
+</div>
+<div style="display:flex; align-items:center; gap:0">
+<div class="card rise" style="--i:0; width:360px">
+<div class="icon-chip"><x-icon name="Globe"></x-icon></div>
+<h3>React SPA</h3>
+<p>Vite, TR/EN i18n, responsive, served by nginx</p>
+</div>
+<div class="arrow-gap" style="width:80px"><x-shape kind="arrow-right"></x-shape></div>
+<div class="card rise" style="--i:1; width:520px">
+<div class="icon-chip"><x-icon name="Code"></x-icon></div>
+<h3>FastAPI backend</h3>
+<p>REST + JWT auth, PBKDF2 passwords. Pipeline: pypdf / python-docx, taxonomy, scikit-learn TF-IDF, rule engine</p>
+</div>
+<div class="arrow-gap" style="width:80px"><x-shape kind="arrow-right"></x-shape></div>
+<div style="display:flex; flex-direction:column; gap:24px; width:560px">
+<div class="card rise" style="--i:2">
+<div class="row" style="gap:20px; align-items:center"><div class="icon-chip"><x-icon name="Database"></x-icon></div><h3>PostgreSQL</h3></div>
+<p>Users, CVs, postings, analyses (JSON results)</p>
+</div>
+<div class="card rise" style="--i:3; border-style:dashed">
+<div class="row" style="gap:20px; align-items:center"><div class="icon-chip"><x-icon name="Lightbulb"></x-icon></div><h3>LLM API (optional)</h3></div>
+<p>Structured JSON advice; rule-based fallback</p>
+</div>
+</div>
+</div>
+<div class="row" style="gap:20px; flex-wrap:wrap">
+<p class="pill">docker compose up</p>
+<p class="pill">32 automated tests</p>
+<p class="pill">SQLite + PostgreSQL verified</p>
+<p class="pill">OpenAPI docs at /docs</p>
+</div>
+<aside>Technology choices follow the proposal: React, Python/FastAPI, PostgreSQL, PDF parsing, TF-IDF and cosine similarity, an LLM for recommendations, Git. The pipeline has no web dependencies, so the same code runs in the API, the tests and the offline evaluation.</aside>
+</section>

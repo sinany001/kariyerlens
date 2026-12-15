@@ -1,0 +1,16 @@
+<section id="learned">
+<div class="head">
+<p class="eyebrow">What evaluation taught us</p>
+<h2>Each failure became a fix and a regression test</h2>
+</div>
+<table>
+<tr><th style="width:38%">Found</th><th style="width:40%">Fix</th><th style="width:22%">Effect</th></tr>
+<tr><td>Same CV scored 16 pts lower in Turkish</td><td>Language-independent skill-token similarity</td><td>gap ≤ 4 pts</td></tr>
+<tr><td>“github.com/…” counted as the Git skill</td><td>Strip links and e-mails before extraction</td><td>precision 1.00</td></tr>
+<tr><td>“REST APIs”, “Python, R, SQL” missed</td><td>Plural forms; single letters in list context</td><td>recall 0.97 → 0.99</td></tr>
+<tr><td>ML flagged weak though a scikit-learn model was built</td><td>A specific tool proves its broader skill</td><td>fairer gaps</td></tr>
+<tr><td>“Learn Communication” as a top priority</td><td>Soft skills become CV evidence advice</td><td>sensible plans</td></tr>
+<tr><td>Old CVs kept an outdated parse</td><td>Re-parse stored text at every analysis</td><td>fixes apply to all</td></tr>
+</table>
+<aside>We treated the evaluation as a debugging tool, not just a final number. Every row here was a real bug found by looking at the metrics or at the generated reports, and each now has an automated test so it can’t come back.</aside>
+</section>
