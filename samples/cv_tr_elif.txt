@@ -1,0 +1,27 @@
+Elif Yıldız
+Bilgisayar Mühendisliği Öğrencisi — Mobil Geliştirme
+elif.yildiz@example.com | github.com/elifyildiz
+
+Hakkımda
+Android ve Flutter ile mobil uygulama geliştirmeyi seven 3. sınıf öğrenciyim.
+
+Eğitim
+Yıldız Teknik Üniversitesi — Bilgisayar Mühendisliği (Lisans), 2023 - 2027
+Not ortalaması: 3.40/4.00
+
+Projeler
+Kampüs Yemekhane Uygulaması
+- Kotlin ve Jetpack Compose ile Android uygulaması geliştirdim; Google Play'de 1.000+ indirme.
+Bütçe Takip Uygulaması
+- Flutter ve Dart ile iOS ve Android için uygulama geliştirdim, Firebase ile veri senkronizasyonu yaptım.
+Hava Durumu Uygulaması
+- REST API entegrasyonu ile Kotlin tabanlı uygulama.
+
+Beceriler
+Kotlin, Java, Flutter, Dart, Android, Firebase, Git, Figma, UI/UX
+
+Sertifikalar
+Android Basics with Compose (Google)
+
+Yabancı Diller
+İngilizce (B2)

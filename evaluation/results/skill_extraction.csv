@@ -1,0 +1,9 @@
+cv,language,gold,found,precision,recall,false_positives,missed
+cv_en_ayse,en,16,16,1.0,1.0,,
+cv_en_can,en,16,15,1.0,0.938,,database_design
+cv_en_deniz,en,6,6,1.0,1.0,,
+cv_en_mehmet,en,9,9,1.0,1.0,,
+cv_tr_ayse,tr,16,16,1.0,1.0,,
+cv_tr_burak,tr,9,9,1.0,1.0,,
+cv_tr_elif,tr,11,11,1.0,1.0,,
+cv_tr_zeynep,tr,14,14,1.0,1.0,,

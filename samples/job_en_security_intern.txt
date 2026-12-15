@@ -1,0 +1,13 @@
+Cyber Security Intern — ShieldOps
+
+Requirements
+- Studying Computer Engineering or a related field
+- Knowledge of computer networks and TCP/IP
+- Linux and Bash scripting
+- Understanding of OWASP Top 10 and common vulnerabilities
+- Good English
+
+Nice to have
+- Python scripting
+- Penetration testing experience
+- Cloud security basics (AWS or Azure)

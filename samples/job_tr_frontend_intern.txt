@@ -1,0 +1,21 @@
+Frontend Geliştirici Stajyer — BrightApps
+
+Hakkımızda
+BrightApps perakende müşterileri için mobil ve web ürünleri geliştirir.
+
+Sorumluluklar
+- Müşteri paneli için kullanıcı arayüzleri geliştirmek.
+- Tasarımcılar ve backend mühendisleriyle iş birliği yapmak.
+
+Aranan Nitelikler
+- Bilgisayar Mühendisliği, Yazılım Mühendisliği veya ilgili bölümlerde okuyan
+- JavaScript, HTML ve CSS bilgisi
+- React deneyimi
+- REST API kullanımı
+- Git ile versiyon kontrolü
+- İyi derecede İngilizce ve iletişim becerileri
+
+Tercih Sebepleri
+- TypeScript
+- Jest ile birim testleri
+- Figma / UI/UX tasarım temelleri

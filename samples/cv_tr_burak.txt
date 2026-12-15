@@ -1,0 +1,27 @@
+Burak Şahin
+Elektrik-Elektronik Mühendisliği Öğrencisi
+burak.sahin@example.com | github.com/buraksahin
+
+Hakkımda
+Gömülü sistemler ve IoT projelerine odaklanan 4. sınıf öğrencisiyim.
+
+Eğitim
+Gebze Teknik Üniversitesi — Elektronik Mühendisliği (Lisans), 2022 - 2026
+Not ortalaması: 2.88/4.00
+
+Deneyim
+Gömülü Yazılım Stajyeri — ElektroTek, 07/2025 - 09/2025
+- STM32 mikrodenetleyici için C dili ile sensör sürücüsü geliştirdim; güç tüketimini %20 azalttım.
+- Linux tabanlı test ortamında birim testleri yazdım.
+
+Projeler
+Akıllı Sera
+- Arduino ve ESP32 ile IoT tabanlı sıcaklık ve nem izleme sistemi geliştirdim.
+Çizgi İzleyen Robot
+- C/C++ ile PID kontrollü robot; yarışmada 2. oldum.
+
+Beceriler
+C, C++, Python, MATLAB, Arduino, STM32, Linux, Git
+
+Yabancı Diller
+İngilizce (B1)

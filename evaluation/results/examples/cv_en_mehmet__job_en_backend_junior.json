@@ -1,0 +1,282 @@
+{
+  "score": 21,
+  "level": "low",
+  "breakdown": [
+    {
+      "key": "required_skills",
+      "label": "Required skills",
+      "weight": 45,
+      "score": 12,
+      "points": 5.6,
+      "explanation": "1 of 8 required skills found (1 shown in projects/experience)."
+    },
+    {
+      "key": "preferred_skills",
+      "label": "Preferred skills",
+      "weight": 15,
+      "score": 0,
+      "points": 0.0,
+      "explanation": "0 of 3 'nice to have' skills found."
+    },
+    {
+      "key": "content_similarity",
+      "label": "Content similarity",
+      "weight": 20,
+      "score": 14,
+      "points": 2.8,
+      "explanation": "TF-IDF cosine similarity between your CV and the posting is 0.07 (≈14% of a strong match)."
+    },
+    {
+      "key": "experience",
+      "label": "Experience",
+      "weight": 10,
+      "score": 30,
+      "points": 3.0,
+      "explanation": "The posting asks for 1 year(s); about 0 month(s) of experience were detected."
+    },
+    {
+      "key": "education",
+      "label": "Education",
+      "weight": 10,
+      "score": 100,
+      "points": 10.0,
+      "explanation": "Relevant education detected (computing / software · GPA 2.95/4)."
+    }
+  ],
+  "skills": {
+    "matched": [
+      {
+        "id": "java",
+        "name": "Java",
+        "category": "language",
+        "category_name": "Programming languages",
+        "importance": "required",
+        "evidence": "demonstrated"
+      }
+    ],
+    "weak": [],
+    "missing": [
+      {
+        "id": "spring",
+        "name": "Spring Boot",
+        "category": "backend",
+        "category_name": "Backend & APIs",
+        "importance": "required"
+      },
+      {
+        "id": "postgresql",
+        "name": "PostgreSQL",
+        "category": "database",
+        "category_name": "Databases",
+        "importance": "required"
+      },
+      {
+        "id": "database_design",
+        "name": "Database design",
+        "category": "database",
+        "category_name": "Databases",
+        "importance": "required"
+      },
+      {
+        "id": "rest_api",
+        "name": "REST APIs",
+        "category": "backend",
+        "category_name": "Backend & APIs",
+        "importance": "required"
+      },
+      {
+        "id": "docker",
+        "name": "Docker",
+        "category": "devops",
+        "category_name": "DevOps & cloud",
+        "importance": "required"
+      },
+      {
+        "id": "ci_cd",
+        "name": "CI/CD",
+        "category": "devops",
+        "category_name": "DevOps & cloud",
+        "importance": "required"
+      },
+      {
+        "id": "testing",
+        "name": "Software testing",
+        "category": "tools",
+        "category_name": "Tools & practices",
+        "importance": "required"
+      },
+      {
+        "id": "kubernetes",
+        "name": "Kubernetes",
+        "category": "devops",
+        "category_name": "DevOps & cloud",
+        "importance": "preferred"
+      },
+      {
+        "id": "aws",
+        "name": "AWS",
+        "category": "devops",
+        "category_name": "DevOps & cloud",
+        "importance": "preferred"
+      },
+      {
+        "id": "microservices",
+        "name": "Microservices",
+        "category": "backend",
+        "category_name": "Backend & APIs",
+        "importance": "preferred"
+      }
+    ],
+    "extra": [
+      {
+        "id": "python",
+        "name": "Python",
+        "category": "language",
+        "category_name": "Programming languages"
+      },
+      {
+        "id": "cpp",
+        "name": "C++",
+        "category": "language",
+        "category_name": "Programming languages"
+      },
+      {
+        "id": "html_css",
+        "name": "HTML & CSS",
+        "category": "web",
+        "category_name": "Web & frontend"
+      },
+      {
+        "id": "mysql",
+        "name": "MySQL",
+        "category": "database",
+        "category_name": "Databases"
+      },
+      {
+        "id": "linux",
+        "name": "Linux",
+        "category": "devops",
+        "category_name": "DevOps & cloud"
+      },
+      {
+        "id": "teamwork",
+        "name": "Teamwork",
+        "category": "soft",
+        "category_name": "Soft skills"
+      },
+      {
+        "id": "problem_solving",
+        "name": "Problem solving",
+        "category": "soft",
+        "category_name": "Soft skills"
+      },
+      {
+        "id": "english",
+        "name": "English",
+        "category": "lang",
+        "category_name": "Spoken languages"
+      }
+    ]
+  },
+  "similarity": 0.071,
+  "summary": null,
+  "recommendations": [
+    {
+      "type": "skill",
+      "priority": "high",
+      "text": "Learn Spring Boot: it is a required skill for this role. Suggested start: spring.io guides."
+    },
+    {
+      "type": "skill",
+      "priority": "high",
+      "text": "Learn PostgreSQL: it is a required skill for this role. Suggested start: PostgreSQL tutorial."
+    },
+    {
+      "type": "skill",
+      "priority": "high",
+      "text": "Learn Database design: it is a required skill for this role. Suggested start: Model a real system with an ER diagram and normalise it."
+    },
+    {
+      "type": "skill",
+      "priority": "high",
+      "text": "Learn REST APIs: it is a required skill for this role. Suggested start: Design and document a REST API with OpenAPI."
+    },
+    {
+      "type": "skill",
+      "priority": "high",
+      "text": "Learn Docker: it is a required skill for this role. Suggested start: Docker Getting Started."
+    },
+    {
+      "type": "skill",
+      "priority": "high",
+      "text": "Learn CI/CD: it is a required skill for this role. Suggested start: Add a GitHub Actions test pipeline to a project."
+    },
+    {
+      "type": "skill",
+      "priority": "high",
+      "text": "Learn Software testing: it is a required skill for this role. Suggested start: Write unit tests for an existing project (pytest/JUnit/Jest)."
+    },
+    {
+      "type": "cv",
+      "priority": "medium",
+      "text": "Your CV is quite short (71 words). Describe projects, courses and responsibilities in more detail."
+    },
+    {
+      "type": "skill",
+      "priority": "low",
+      "text": "Consider picking up Kubernetes — it is listed as a plus. Kubernetes basics interactive tutorial."
+    },
+    {
+      "type": "skill",
+      "priority": "low",
+      "text": "Consider picking up AWS — it is listed as a plus. AWS Cloud Practitioner Essentials."
+    },
+    {
+      "type": "skill",
+      "priority": "low",
+      "text": "Consider picking up Microservices — it is listed as a plus. Split a monolith demo into two services with Docker Compose."
+    },
+    {
+      "type": "cv",
+      "priority": "low",
+      "text": "Add a 2–3 line summary at the top tailored to the target role."
+    },
+    {
+      "type": "cv",
+      "priority": "low",
+      "text": "Add your LinkedIn profile link."
+    },
+    {
+      "type": "cv",
+      "priority": "low",
+      "text": "Mirror the posting's wording for skills you already have, so ATS keyword filters recognise them."
+    }
+  ],
+  "roadmap": [
+    {
+      "title": "Close the critical gaps",
+      "timeframe": "Weeks 1–3",
+      "items": [
+        "Study Spring Boot (spring.io guides)",
+        "Study PostgreSQL (PostgreSQL tutorial)",
+        "Study Database design (Model a real system with an ER diagram and normalise it)"
+      ]
+    },
+    {
+      "title": "Prove it with a portfolio project",
+      "timeframe": "Weeks 4–7",
+      "items": [
+        "Build a small end-to-end project that uses Spring Boot, PostgreSQL, Database design; publish it on GitHub with a README and screenshots",
+        "Update your CV with the new project and skills, then re-run this analysis"
+      ]
+    },
+    {
+      "title": "Strengthen and apply",
+      "timeframe": "Weeks 8–9",
+      "items": [
+        "Explore the nice-to-have skills: Kubernetes, AWS, Microservices",
+        "Apply to this and similar positions; prepare to explain your project in interviews"
+      ]
+    }
+  ]
+}

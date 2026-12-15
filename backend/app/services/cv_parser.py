@@ -178,6 +178,14 @@ def parse_cv(text: str) -> dict:
         else:
             evidence[skill_id] = "listed"
 
+    # Using a specific tool in a project is evidence for the broader skill it belongs to:
+    # a scikit-learn model demonstrates machine learning even if "ML" only appears in the summary.
+    for skill_id, ev in list(evidence.items()):
+        if ev in ("listed", "mentioned") and any(
+            evidence[other] == "demonstrated" and skill_id in SKILL_BY_ID[other].related for other in evidence
+        ):
+            evidence[skill_id] = "supported"
+
     gpa = None
     if m := GPA_RE.search(folded_all):
         value = float(m.group(1).replace(",", "."))

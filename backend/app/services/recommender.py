@@ -14,7 +14,13 @@ from .skills import SKILL_BY_ID
 
 log = logging.getLogger(__name__)
 
+SOFT_CATEGORIES = {"soft", "lang"}
+
 M = {
+    "show_soft": {
+        "en": "The posting asks for {skill}, but your CV doesn't show it. Add concrete evidence (e.g. {resource}).",
+        "tr": "İlan {skill} istiyor ancak CV'niz bunu göstermiyor. Somut bir kanıt ekleyin (ör. {resource}).",
+    },
     "learn_missing": {
         "en": "Learn {skill}: it is a required skill for this role. Suggested start: {resource}.",
         "tr": "{skill} öğrenin: bu pozisyon için zorunlu bir beceri. Önerilen başlangıç: {resource}.",
@@ -77,6 +83,7 @@ LANG_NAMES = {"en": {"en": "English", "tr": "Turkish"}, "tr": {"en": "İngilizce
 
 ROADMAP = {
     "phase1": {"en": "Close the critical gaps", "tr": "Kritik eksikleri kapatın"},
+    "phase1_evidence": {"en": "Strengthen your evidence", "tr": "Kanıtlarınızı güçlendirin"},
     "phase2": {"en": "Prove it with a portfolio project", "tr": "Bir portföy projesiyle kanıtlayın"},
     "phase3": {"en": "Strengthen and apply", "tr": "Güçlendirin ve başvurun"},
     "weeks": {"en": "Weeks {a}–{b}", "tr": "{a}–{b}. haftalar"},
@@ -111,6 +118,11 @@ def rule_based(cv: dict, job: dict, match: dict, lang: str) -> dict:
 
     for row in skills["missing"]:
         s = SKILL_BY_ID[row["id"]]
+        if s.category in SOFT_CATEGORIES:
+            # Soft skills and languages are shown, not studied: point to evidence the CV can add.
+            recs.append({"type": "cv", "priority": "medium" if row["importance"] == "required" else "low",
+                         "text": M["show_soft"][lang].format(skill=s.name(lang), resource=s.resource(lang))})
+            continue
         key = "learn_missing" if row["importance"] == "required" else "learn_preferred"
         recs.append({"type": "skill", "priority": "high" if row["importance"] == "required" else "low",
                      "text": M[key][lang].format(skill=s.name(lang), resource=s.resource(lang))})
@@ -156,8 +168,9 @@ def rule_based(cv: dict, job: dict, match: dict, lang: str) -> dict:
 
 
 def _roadmap(skills: dict, lang: str) -> list[dict]:
-    missing_req = [r["id"] for r in skills["missing"] if r["importance"] == "required"]
-    missing_pref = [r["id"] for r in skills["missing"] if r["importance"] == "preferred"]
+    technical = [r for r in skills["missing"] if SKILL_BY_ID[r["id"]].category not in SOFT_CATEGORIES]
+    missing_req = [r["id"] for r in technical if r["importance"] == "required"]
+    missing_pref = [r["id"] for r in technical if r["importance"] == "preferred"]
     weak = [r["id"] for r in skills["weak"]]
     weak_evidence = {r["id"]: r["evidence"] for r in skills["weak"]}
 
@@ -179,7 +192,8 @@ def _roadmap(skills: dict, lang: str) -> list[dict]:
 
     phases = []
     week = 1
-    for key, items, length in (("phase1", phase1, 3), ("phase2", phase2, 4), ("phase3", phase3, 2)):
+    phase1_key = "phase1" if focus else "phase1_evidence"
+    for key, items, length in ((phase1_key, phase1, 3), ("phase2", phase2, 4), ("phase3", phase3, 2)):
         if not items:
             continue
         phases.append({

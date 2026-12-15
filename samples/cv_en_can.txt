@@ -1,0 +1,28 @@
+Can Öztürk
+Software Engineering Student — Backend & Cloud
+can.ozturk@example.com | github.com/canozturk | linkedin.com/in/canozturk
+
+Summary
+Final-year software engineering student focused on backend services and DevOps.
+
+Education
+Istanbul Technical University — B.Sc. Software Engineering, 2021 - 2025
+GPA: 3.05/4.00
+
+Experience
+Backend Developer Intern — CloudCo, 06/2024 - 09/2024
+- Developed REST APIs with Java and Spring Boot serving 10k daily requests.
+- Designed PostgreSQL schemas and wrote unit tests with JUnit, raising coverage to 80%.
+Part-time Backend Developer — StartupX, 10/2024 - Present
+- Containerized services with Docker and set up CI/CD pipelines with GitHub Actions.
+- Deployed microservices on AWS (EC2, S3) and Kubernetes.
+
+Projects
+Ticketing Platform
+- Built a microservice-based ticketing system with Spring Boot, Redis and Kafka.
+
+Skills
+Java, Spring Boot, PostgreSQL, Redis, Docker, Kubernetes, AWS, Linux, Git, CI/CD, REST, Microservices
+
+Languages
+English (C1), Turkish (native)

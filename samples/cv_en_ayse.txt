@@ -1,0 +1,28 @@
+Ayşe Demir
+Computer Engineering Student
+ayse.demir@example.com | +90 555 123 45 67 | github.com/aysedemir | linkedin.com/in/aysedemir
+
+Summary
+Third-year computer engineering student interested in web development and data analysis.
+
+Education
+Üsküdar University — B.Sc. Computer Engineering, 2022 - 2026
+GPA: 3.21/4.00
+
+Experience
+Software Intern — ABC Technology, 07/2025 - 09/2025
+- Developed 4 new screens for the customer dashboard using React and TypeScript.
+- Integrated REST APIs and reduced page load time by 25%.
+- Took part in teamwork and code reviews using Git.
+
+Projects
+Campus Events App
+- Developed an event registration system using Node.js, Express and MongoDB; used by 300+ students.
+Movie Recommender
+- Built a simple recommendation model with Python, pandas and scikit-learn.
+
+Skills
+JavaScript, TypeScript, React, HTML, CSS, Python, SQL, Git, Docker
+
+Languages
+English (B2)

@@ -1,0 +1,99 @@
+{
+  "pairs": 64,
+  "cvs": 8,
+  "jobs": 8,
+  "skill_extraction": {
+    "micro_precision": 1.0,
+    "micro_recall": 0.99,
+    "micro_f1": 0.995
+  },
+  "ranking": {
+    "spearman_rho": 0.662,
+    "spearman_p": 2.6e-09,
+    "kendall_tau": 0.559,
+    "kendall_p": 1.92e-08,
+    "top1_accuracy": "7/8",
+    "pairwise_accuracy": 0.847,
+    "pairwise_n": 124
+  },
+  "good_fit_threshold_55": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 12,
+    "fp": 0,
+    "fn": 0
+  },
+  "score_by_label": {
+    "0": {
+      "n": 37,
+      "mean": 30.9,
+      "min": 13,
+      "max": 54
+    },
+    "1": {
+      "n": 15,
+      "mean": 39.1,
+      "min": 21,
+      "max": 54
+    },
+    "2": {
+      "n": 2,
+      "mean": 65,
+      "min": 64,
+      "max": 66
+    },
+    "3": {
+      "n": 10,
+      "mean": 81.1,
+      "min": 68,
+      "max": 95
+    }
+  },
+  "cross_language": {
+    "mean_abs_diff": 1.5,
+    "max_abs_diff": 4,
+    "n": 16
+  },
+  "per_cv_top_match": {
+    "cv_en_ayse": {
+      "top_job": "job_en_frontend_intern",
+      "top_score": 70,
+      "top_label": 3
+    },
+    "cv_en_can": {
+      "top_job": "job_en_backend_junior",
+      "top_score": 94,
+      "top_label": 3
+    },
+    "cv_en_deniz": {
+      "top_job": "job_en_security_intern",
+      "top_score": 82,
+      "top_label": 3
+    },
+    "cv_en_mehmet": {
+      "top_job": "job_tr_embedded_engineer",
+      "top_score": 40,
+      "top_label": 0
+    },
+    "cv_tr_ayse": {
+      "top_job": "job_tr_frontend_intern",
+      "top_score": 71,
+      "top_label": 3
+    },
+    "cv_tr_burak": {
+      "top_job": "job_tr_embedded_engineer",
+      "top_score": 92,
+      "top_label": 3
+    },
+    "cv_tr_elif": {
+      "top_job": "job_tr_mobile_intern",
+      "top_score": 81,
+      "top_label": 3
+    },
+    "cv_tr_zeynep": {
+      "top_job": "job_tr_data_intern",
+      "top_score": 95,
+      "top_label": 3
+    }
+  }
+}

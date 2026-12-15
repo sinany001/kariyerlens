@@ -1,0 +1,17 @@
+kind,pair,other,score_a,score_b,diff
+cv,cv_tr_ayse / cv_en_ayse,job_en_backend_junior,24,24,0
+cv,cv_tr_ayse / cv_en_ayse,job_en_frontend_intern,68,70,2
+cv,cv_tr_ayse / cv_en_ayse,job_en_ml_intern,53,54,1
+cv,cv_tr_ayse / cv_en_ayse,job_en_security_intern,33,35,2
+cv,cv_tr_ayse / cv_en_ayse,job_tr_data_intern,66,64,2
+cv,cv_tr_ayse / cv_en_ayse,job_tr_embedded_engineer,36,35,1
+cv,cv_tr_ayse / cv_en_ayse,job_tr_frontend_intern,71,70,1
+cv,cv_tr_ayse / cv_en_ayse,job_tr_mobile_intern,49,47,2
+job,job_en_frontend_intern / job_tr_frontend_intern,cv_en_ayse,70,70,0
+job,job_en_frontend_intern / job_tr_frontend_intern,cv_en_can,51,47,4
+job,job_en_frontend_intern / job_tr_frontend_intern,cv_en_deniz,29,26,3
+job,job_en_frontend_intern / job_tr_frontend_intern,cv_en_mehmet,34,35,1
+job,job_en_frontend_intern / job_tr_frontend_intern,cv_tr_ayse,68,71,3
+job,job_en_frontend_intern / job_tr_frontend_intern,cv_tr_burak,35,35,0
+job,job_en_frontend_intern / job_tr_frontend_intern,cv_tr_elif,41,40,1
+job,job_en_frontend_intern / job_tr_frontend_intern,cv_tr_zeynep,31,30,1

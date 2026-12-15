@@ -1,0 +1,11 @@
+{
+  "_note": "Skills a human reader finds in each CV, using taxonomy ids. Written by the team before running the extractor.",
+  "cv_tr_ayse": ["python", "javascript", "typescript", "html_css", "react", "nodejs", "rest_api", "scikit_learn", "pandas", "data_analysis", "sql", "mongodb", "git", "docker", "teamwork", "english"],
+  "cv_en_ayse": ["python", "javascript", "typescript", "html_css", "react", "nodejs", "rest_api", "scikit_learn", "pandas", "data_analysis", "sql", "mongodb", "git", "docker", "teamwork", "english"],
+  "cv_en_mehmet": ["java", "cpp", "python", "mysql", "html_css", "linux", "problem_solving", "teamwork", "english"],
+  "cv_tr_zeynep": ["python", "r", "sql", "pandas", "scikit_learn", "pytorch", "tensorflow", "data_viz", "data_analysis", "machine_learning", "nlp", "deep_learning", "git", "english"],
+  "cv_en_can": ["java", "spring", "postgresql", "redis", "docker", "kubernetes", "aws", "linux", "git", "ci_cd", "rest_api", "microservices", "testing", "database_design", "big_data", "english"],
+  "cv_tr_elif": ["kotlin", "java", "flutter", "dart", "android", "ios", "gcp", "git", "ui_ux", "rest_api", "english"],
+  "cv_en_deniz": ["linux", "python", "networking", "security", "git", "english"],
+  "cv_tr_burak": ["c", "cpp", "python", "matlab", "embedded", "linux", "git", "testing", "english"]
+}

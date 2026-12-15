@@ -1,0 +1,13 @@
+Mobil Uygulama Geliştirici Stajyer — Hızlı Market
+
+Aranan Nitelikler
+- Bilgisayar veya Yazılım Mühendisliği öğrencisi
+- Kotlin ile Android uygulama geliştirme deneyimi
+- REST API entegrasyonu
+- Git kullanımı
+- Takım çalışmasına yatkın
+
+Tercih Sebepleri
+- Flutter deneyimi
+- Firebase bilgisi
+- Figma ile UI/UX tasarım temelleri

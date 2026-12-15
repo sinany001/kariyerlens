@@ -72,7 +72,7 @@ SKILLS: list[Skill] = [
     _s("php", "PHP", "PHP", "language", ["php"],
        "PHP The Right Way + a Laravel tutorial", "PHP The Right Way + Laravel eğitimi"),
     _s("rust", "Rust", "Rust", "language", ["rust"], "The Rust Book", "The Rust Book"),
-    _s("r", "R", "R", "language", ["r programming", "r dili", "rstudio"], "R for Data Science (free online)", "R for Data Science (ücretsiz çevrimiçi)"),
+    _s("r", "R", "R", "language", ["r", "r programming", "r dili", "rstudio"], "R for Data Science (free online)", "R for Data Science (ücretsiz çevrimiçi)"),
     _s("matlab", "MATLAB", "MATLAB", "language", ["matlab"], "MATLAB Onramp", "MATLAB Onramp"),
     _s("dart", "Dart", "Dart", "language", ["dart"], "dart.dev tour", "dart.dev turu"),
 
@@ -191,14 +191,19 @@ SKILLS: list[Skill] = [
 SKILL_BY_ID = {s.id: s for s in SKILLS}
 
 # Aliases that are common English/Turkish words and need extra context to count.
-_AMBIGUOUS = {"go", "node", "rest", "cloud", "bulut*", "ml", "ts", "js", "rag", "swift", "rust", "network*",
+_AMBIGUOUS = {"go", "r", "node", "rest", "cloud", "bulut*", "ml", "ts", "js", "rag", "swift", "rust", "network*",
               "sprint*", "database*", "veritabani*", "container*", "testing", "ux", "lambda", "s3"}
 
 
 def _alias_pattern(alias: str) -> str:
     stem = alias.rstrip("*")
     body = re.escape(stem).replace(r"\ ", r"[\s\-]+")
-    tail = r"[a-z]{0,6}" if alias.endswith("*") else ""
+    if alias.endswith("*"):
+        tail = r"[a-z]{0,6}"
+    elif len(stem) >= 3 and stem[-1].isalpha():
+        tail = "s?"  # English plural: "REST APIs", "microservices"
+    else:
+        tail = ""
     # Treat letters, digits, '+' and '#' as word characters so 'c++' and 'java' stay distinct
     # from 'c' and 'javascript'. An apostrophe ends a word, so "Python'da" still matches.
     return rf"(?<![a-z0-9+#]){body}{tail}(?![a-z0-9+#])"
@@ -219,9 +224,13 @@ for _skill in SKILLS:
         _AMBIGUOUS_PATTERNS.append((_skill, re.compile(rf"(?:^|[,;/|:(]\s*)(?:{alt})\s*(?=$|[,;/|)])")))
 
 
+# Links and e-mail addresses are not skill claims: "github.com/ayse" must not count as Git.
+_LINK_RE = re.compile(r"https?://\S+|www\.\S+|[\w.+-]+@[\w-]+\.[\w.-]+|\b[\w-]+(?:\.[\w-]+)+/\S*")
+
+
 def find_skills(text: str) -> dict[str, int]:
     """Return {skill_id: occurrence_count} for the skills mentioned in ``text``."""
-    folded = fold(text)
+    folded = _LINK_RE.sub(" ", fold(text))
     found: dict[str, int] = {}
     for skill, pattern in _PATTERNS:
         n = len(pattern.findall(folded))

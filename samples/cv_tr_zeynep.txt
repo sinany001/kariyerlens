@@ -1,0 +1,32 @@
+Zeynep Arslan
+İstatistik ve Veri Bilimi Öğrencisi
+zeynep.arslan@example.com | github.com/zeyneparslan | linkedin.com/in/zeyneparslan
+
+Özet
+Makine öğrenmesi ve doğal dil işleme alanında kariyer hedefleyen 4. sınıf istatistik öğrencisiyim.
+
+Eğitim
+Marmara Üniversitesi — İstatistik (Lisans), 2022 - 2026
+Not ortalaması: 3.58/4.00
+
+Deneyim
+Veri Bilimi Stajyeri — XYZ Bankası, 06/2025 - 09/2025
+- Python, pandas ve scikit-learn ile müşteri kaybı tahmin modeli geliştirdim; modelin doğruluğu %87.
+- SQL sorgularıyla 2 milyon satırlık veriyi analiz ettim ve Power BI ile yönetim raporu hazırladım.
+Araştırma Asistanı — Marmara Üniversitesi, 02/2025 - 06/2025
+- PyTorch ile Türkçe metinler için duygu analizi (NLP) modeli eğittim.
+
+Projeler
+Türkçe Haber Sınıflandırma
+- Transformer tabanlı bir modelle 5 kategoride %91 doğruluk elde ettim.
+Kaggle Ev Fiyatı Tahmini
+- Veri analizi ve veri görselleştirme (matplotlib, seaborn) ile ilk %10'a girdim.
+
+Beceriler
+Python, R, SQL, pandas, NumPy, scikit-learn, PyTorch, TensorFlow, Power BI, Git, İstatistik
+
+Sertifikalar
+Deep Learning Specialization (Coursera)
+
+Yabancı Diller
+İngilizce (C1)

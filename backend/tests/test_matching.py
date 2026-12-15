@@ -53,3 +53,27 @@ def test_rule_based_recommendations_and_roadmap():
     assert out["recommendations"][0]["priority"] == "high"
     assert 2 <= len(out["roadmap"]) <= 3
     assert all(p["items"] for p in out["roadmap"])
+
+
+def test_translated_cv_scores_consistently():
+    # The same CV in Turkish and English should get nearly the same score for every posting.
+    jobs = ["job_en_frontend_intern", "job_tr_data_intern", "job_tr_mobile_intern", "job_en_backend_junior"]
+    for j in jobs:
+        tr = _run("cv_tr_ayse.txt", f"{j}.txt")[2]["score"]
+        en = _run("cv_en_ayse.txt", f"{j}.txt")[2]["score"]
+        assert abs(tr - en) <= 6, (j, tr, en)
+
+
+def test_specific_tool_in_project_supports_broader_skill():
+    cv = parse_cv((SAMPLES / "cv_tr_zeynep.txt").read_text())
+    # "Makine öğrenmesi" appears only in the summary, but scikit-learn is used in her internship.
+    assert cv["skills"]["machine_learning"]["evidence"] == "supported"
+
+
+def test_missing_soft_skill_is_cv_advice_not_a_study_item():
+    cv, job, r = _run("cv_tr_ayse.txt", "job_en_frontend_intern.txt")
+    assert "communication" in {s["id"] for s in r["skills"]["missing"]}
+    out = rule_based(cv, job, r, "en")
+    comm = [x for x in out["recommendations"] if "Communication" in x["text"]]
+    assert comm and all(x["type"] == "cv" and x["priority"] != "high" for x in comm)
+    assert not any("Communication" in item for phase in out["roadmap"] for item in phase["items"])

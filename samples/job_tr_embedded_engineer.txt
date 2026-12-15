@@ -1,0 +1,13 @@
+Gömülü Yazılım Mühendisi (Yeni Mezun) — Aselsis
+
+Aranan Nitelikler
+- Elektrik-Elektronik veya Bilgisayar Mühendisliği mezunu
+- C ve C++ programlama
+- Mikrodenetleyiciler (STM32 veya benzeri) ile deneyim
+- Linux bilgisi
+- Yazılım testi ve birim test deneyimi
+
+Tercih Sebepleri
+- Python ile test otomasyonu
+- Git kullanımı
+- İyi derecede İngilizce

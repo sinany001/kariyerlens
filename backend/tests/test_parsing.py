@@ -89,3 +89,12 @@ def test_pdf_and_docx_extraction(tmp_path):
     pdf = SAMPLES / "cv_tr_ayse.pdf"
     if pdf.exists():
         assert "Bilgisayar" in extract_text("cv.pdf", pdf.read_bytes())
+
+
+def test_links_plurals_and_single_letter_languages():
+    assert "git" not in find_skills("github.com/mehmet | linkedin.com/in/mehmet | mehmet@git.com")
+    assert "rest_api" in find_skills("Integrated REST APIs and microservices")
+    assert "microservices" in find_skills("Integrated REST APIs and microservices")
+    assert "r" in find_skills("Python, R, SQL")
+    assert "r" not in find_skills("R&D department")
+    assert "dotnet" in find_skills("ASP.NET Core developer")   # a dotted name is not a link

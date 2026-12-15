@@ -1,0 +1,2 @@
+# Extra dependency for evaluation/plot_results.py (backend/requirements.txt covers the rest)
+matplotlib>=3.8

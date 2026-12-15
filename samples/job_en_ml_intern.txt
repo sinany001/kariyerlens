@@ -1,0 +1,14 @@
+Machine Learning Intern — LinguaAI
+
+Requirements
+- Studying Computer Engineering, Statistics, Mathematics or a related field
+- Strong Python skills
+- Machine learning fundamentals and scikit-learn
+- Experience with PyTorch or TensorFlow
+- Natural language processing projects
+- English (C1)
+
+Nice to have
+- Experience with LLMs or transformers
+- SQL
+- Git

@@ -26,9 +26,9 @@ WEIGHTS = {
 # How much a skill counts depending on where the CV shows it.
 EVIDENCE_CREDIT = {"demonstrated": 1.0, "supported": 0.8, "mentioned": 0.75, "listed": 0.6}
 
-# Cosine similarity between a CV and a job ad rarely exceeds ~0.3 even for a strong fit,
-# so the raw value is rescaled against this ceiling.
-SIMILARITY_CEILING = 0.30
+# Even a strong CV/posting pair rarely exceeds ~0.5 hybrid similarity, so the raw value is
+# rescaled against this ceiling (chosen on the sample set, see evaluation/README.md).
+SIMILARITY_CEILING = 0.50
 
 T = {
     "required_skills": {
@@ -102,31 +102,46 @@ def _skill_credit(cv_skills: dict, skill_id: str) -> float:
     return 0.0
 
 
-def _canonical_text(text: str) -> str:
-    """Folded text plus one canonical token per skill mention, so a Turkish CV and an
-    English posting still share vocabulary for the skills they have in common."""
-    skill_tokens = []
+def _skill_tokens(text: str) -> list[str]:
+    """One canonical, language-independent token per skill mention (capped at 5)."""
+    tokens = []
     for sid, n in find_skills(text).items():
-        skill_tokens.extend([f"skill_{sid}"] * min(n, 5))
-    return " ".join(tokenize(text) + skill_tokens)
+        tokens.extend([f"skill_{sid}"] * min(n, 5))
+    return tokens
+
+
+def _canonical_text(text: str) -> str:
+    """Folded words plus canonical skill tokens."""
+    return " ".join(tokenize(text) + _skill_tokens(text))
 
 
 @lru_cache(maxsize=1)
-def _reference_corpus() -> tuple[str, ...]:
+def _reference_corpus() -> tuple[tuple[str, ...], tuple[str, ...]]:
     path = Path(__file__).resolve().parent.parent / "data" / "reference_corpus.json"
-    return tuple(_canonical_text(t) for t in json.loads(path.read_text(encoding="utf-8")))
+    texts = json.loads(path.read_text(encoding="utf-8"))
+    return tuple(_canonical_text(t) for t in texts), tuple(" ".join(_skill_tokens(t)) for t in texts)
 
 
-def content_similarity(cv_text: str, job_text: str) -> float:
-    docs = [_canonical_text(cv_text), _canonical_text(job_text)]
+def _tfidf_cosine(docs: list[str], corpus: tuple[str, ...]) -> float:
     if not all(docs):
         return 0.0
     # IDF is learned from a reference corpus of TR/EN postings plus the two documents.
     # Fitting on the pair alone would give shared terms the *lowest* weight.
     vectorizer = TfidfVectorizer(token_pattern=r"[^ ]+", sublinear_tf=True)
-    vectorizer.fit(list(_reference_corpus()) + docs)
+    vectorizer.fit(list(corpus) + docs)
     matrix = vectorizer.transform(docs)
     return float(cosine_similarity(matrix[0], matrix[1])[0, 0])
+
+
+def content_similarity(cv_text: str, job_text: str) -> float:
+    """Average of two TF-IDF cosine similarities:
+    - full text (words + skill tokens): captures domain vocabulary, but favours same-language pairs;
+    - skill tokens only: language-independent, so a Turkish CV and an English posting compare fairly.
+    """
+    text_corpus, skill_corpus = _reference_corpus()
+    full = _tfidf_cosine([_canonical_text(cv_text), _canonical_text(job_text)], text_corpus)
+    skills = _tfidf_cosine([" ".join(_skill_tokens(cv_text)), " ".join(_skill_tokens(job_text))], skill_corpus)
+    return (full + skills) / 2
 
 
 def _education_component(cv: dict, job: dict, lang: str) -> tuple[float, str]:

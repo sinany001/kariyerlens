@@ -1,0 +1,251 @@
+{
+  "score": 68,
+  "level": "good",
+  "breakdown": [
+    {
+      "key": "required_skills",
+      "label": "Required skills",
+      "weight": 45,
+      "score": 74,
+      "points": 33.4,
+      "explanation": "6 of 7 required skills found (5 shown in projects/experience)."
+    },
+    {
+      "key": "preferred_skills",
+      "label": "Preferred skills",
+      "weight": 15,
+      "score": 33,
+      "points": 5.0,
+      "explanation": "1 of 3 'nice to have' skills found."
+    },
+    {
+      "key": "content_similarity",
+      "label": "Content similarity",
+      "weight": 20,
+      "score": 62,
+      "points": 12.3,
+      "explanation": "TF-IDF cosine similarity between your CV and the posting is 0.31 (≈62% of a strong match)."
+    },
+    {
+      "key": "experience",
+      "label": "Experience",
+      "weight": 10,
+      "score": 70,
+      "points": 7.0,
+      "explanation": "Entry-level role: 3 month(s) of experience and 2 project entr(y/ies) detected."
+    },
+    {
+      "key": "education",
+      "label": "Education",
+      "weight": 10,
+      "score": 100,
+      "points": 10.0,
+      "explanation": "Relevant education detected (computing / software · GPA 3.21/4)."
+    }
+  ],
+  "skills": {
+    "matched": [
+      {
+        "id": "javascript",
+        "name": "JavaScript",
+        "category": "language",
+        "category_name": "Programming languages",
+        "importance": "required",
+        "evidence": "supported"
+      },
+      {
+        "id": "react",
+        "name": "React",
+        "category": "web",
+        "category_name": "Web & frontend",
+        "importance": "required",
+        "evidence": "demonstrated"
+      },
+      {
+        "id": "rest_api",
+        "name": "REST APIs",
+        "category": "backend",
+        "category_name": "Backend & APIs",
+        "importance": "required",
+        "evidence": "demonstrated"
+      },
+      {
+        "id": "git",
+        "name": "Git & GitHub",
+        "category": "devops",
+        "category_name": "DevOps & cloud",
+        "importance": "required",
+        "evidence": "demonstrated"
+      },
+      {
+        "id": "english",
+        "name": "English",
+        "category": "lang",
+        "category_name": "Spoken languages",
+        "importance": "required",
+        "evidence": "supported"
+      },
+      {
+        "id": "typescript",
+        "name": "TypeScript",
+        "category": "language",
+        "category_name": "Programming languages",
+        "importance": "preferred",
+        "evidence": "demonstrated"
+      }
+    ],
+    "weak": [
+      {
+        "id": "html_css",
+        "name": "HTML & CSS",
+        "category": "web",
+        "category_name": "Web & frontend",
+        "importance": "required",
+        "evidence": "listed"
+      }
+    ],
+    "missing": [
+      {
+        "id": "communication",
+        "name": "Communication",
+        "category": "soft",
+        "category_name": "Soft skills",
+        "importance": "required"
+      },
+      {
+        "id": "testing",
+        "name": "Software testing",
+        "category": "tools",
+        "category_name": "Tools & practices",
+        "importance": "preferred"
+      },
+      {
+        "id": "ui_ux",
+        "name": "UI/UX design",
+        "category": "web",
+        "category_name": "Web & frontend",
+        "importance": "preferred"
+      }
+    ],
+    "extra": [
+      {
+        "id": "python",
+        "name": "Python",
+        "category": "language",
+        "category_name": "Programming languages"
+      },
+      {
+        "id": "nodejs",
+        "name": "Node.js",
+        "category": "backend",
+        "category_name": "Backend & APIs"
+      },
+      {
+        "id": "scikit_learn",
+        "name": "scikit-learn",
+        "category": "data",
+        "category_name": "Data & AI"
+      },
+      {
+        "id": "pandas",
+        "name": "pandas / NumPy",
+        "category": "data",
+        "category_name": "Data & AI"
+      },
+      {
+        "id": "data_analysis",
+        "name": "Data analysis",
+        "category": "data",
+        "category_name": "Data & AI"
+      },
+      {
+        "id": "sql",
+        "name": "SQL",
+        "category": "database",
+        "category_name": "Databases"
+      },
+      {
+        "id": "mongodb",
+        "name": "MongoDB",
+        "category": "database",
+        "category_name": "Databases"
+      },
+      {
+        "id": "docker",
+        "name": "Docker",
+        "category": "devops",
+        "category_name": "DevOps & cloud"
+      },
+      {
+        "id": "teamwork",
+        "name": "Teamwork",
+        "category": "soft",
+        "category_name": "Soft skills"
+      }
+    ]
+  },
+  "similarity": 0.308,
+  "summary": null,
+  "recommendations": [
+    {
+      "type": "cv",
+      "priority": "medium",
+      "text": "The posting asks for Communication, but your CV doesn't show it. Add concrete evidence (e.g. Present a project at a club/meetup; write clear READMEs)."
+    },
+    {
+      "type": "cv",
+      "priority": "medium",
+      "text": "Show HTML & CSS in action: you list it, but no project or experience demonstrates it. Add a bullet describing what you built with it."
+    },
+    {
+      "type": "cv",
+      "priority": "medium",
+      "text": "Your CV is quite short (131 words). Describe projects, courses and responsibilities in more detail."
+    },
+    {
+      "type": "cv",
+      "priority": "medium",
+      "text": "The posting is in English but your CV is in Turkish. Consider submitting a CV in the posting's language."
+    },
+    {
+      "type": "skill",
+      "priority": "low",
+      "text": "Consider picking up Software testing — it is listed as a plus. Write unit tests for an existing project (pytest/JUnit/Jest)."
+    },
+    {
+      "type": "skill",
+      "priority": "low",
+      "text": "Consider picking up UI/UX design — it is listed as a plus. Google UX Design certificate; Figma prototypes."
+    },
+    {
+      "type": "cv",
+      "priority": "low",
+      "text": "Mirror the posting's wording for skills you already have, so ATS keyword filters recognise them."
+    }
+  ],
+  "roadmap": [
+    {
+      "title": "Strengthen your evidence",
+      "timeframe": "Weeks 1–3",
+      "items": [
+        "Show HTML & CSS in action: you list it, but no project or experience demonstrates it. Add a bullet describing what you built with it."
+      ]
+    },
+    {
+      "title": "Prove it with a portfolio project",
+      "timeframe": "Weeks 4–7",
+      "items": [
+        "Build a small end-to-end project that uses HTML & CSS; publish it on GitHub with a README and screenshots",
+        "Update your CV with the new project and skills, then re-run this analysis"
+      ]
+    },
+    {
+      "title": "Strengthen and apply",
+      "timeframe": "Weeks 8–9",
+      "items": [
+        "Explore the nice-to-have skills: Software testing, UI/UX design",
+        "Apply to this and similar positions; prepare to explain your project in interviews"
+      ]
+    }
+  ]
+}

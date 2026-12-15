@@ -1,0 +1,224 @@
+{
+  "score": 88,
+  "level": "strong",
+  "breakdown": [
+    {
+      "key": "required_skills",
+      "label": "Zorunlu beceriler",
+      "weight": 45,
+      "score": 90,
+      "points": 40.5,
+      "explanation": "8 zorunlu becerinin 8 tanesi bulundu (7 tanesi proje/deneyimde gösterilmiş)."
+    },
+    {
+      "key": "preferred_skills",
+      "label": "Tercih sebebi beceriler",
+      "weight": 15,
+      "score": 65,
+      "points": 9.8,
+      "explanation": "4 tercih sebebi becerinin 3 tanesi bulundu."
+    },
+    {
+      "key": "content_similarity",
+      "label": "İçerik benzerliği",
+      "weight": 20,
+      "score": 89,
+      "points": 17.8,
+      "explanation": "CV'niz ile ilan arasındaki TF-IDF kosinüs benzerliği 0.45 (güçlü bir eşleşmenin ≈%89'i)."
+    },
+    {
+      "key": "experience",
+      "label": "Deneyim",
+      "weight": 10,
+      "score": 100,
+      "points": 10.0,
+      "explanation": "Giriş seviyesi pozisyon: 8 ay deneyim ve 2 proje kaydı tespit edildi."
+    },
+    {
+      "key": "education",
+      "label": "Eğitim",
+      "weight": 10,
+      "score": 100,
+      "points": 10.0,
+      "explanation": "İlgili eğitim bilgisi bulundu (matematik / istatistik · GPA 3.58/4)."
+    }
+  ],
+  "skills": {
+    "matched": [
+      {
+        "id": "machine_learning",
+        "name": "Makine öğrenmesi",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ",
+        "importance": "required",
+        "evidence": "supported"
+      },
+      {
+        "id": "data_analysis",
+        "name": "Veri analizi",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ",
+        "importance": "required",
+        "evidence": "demonstrated"
+      },
+      {
+        "id": "python",
+        "name": "Python",
+        "category": "language",
+        "category_name": "Programlama dilleri",
+        "importance": "required",
+        "evidence": "demonstrated"
+      },
+      {
+        "id": "scikit_learn",
+        "name": "scikit-learn",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ",
+        "importance": "required",
+        "evidence": "demonstrated"
+      },
+      {
+        "id": "pytorch",
+        "name": "PyTorch",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ",
+        "importance": "required",
+        "evidence": "demonstrated"
+      },
+      {
+        "id": "nlp",
+        "name": "Doğal dil işleme",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ",
+        "importance": "required",
+        "evidence": "demonstrated"
+      },
+      {
+        "id": "english",
+        "name": "İngilizce",
+        "category": "lang",
+        "category_name": "Yabancı diller",
+        "importance": "required",
+        "evidence": "supported"
+      },
+      {
+        "id": "deep_learning",
+        "name": "Derin öğrenme",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ",
+        "importance": "preferred",
+        "evidence": "demonstrated"
+      },
+      {
+        "id": "sql",
+        "name": "SQL",
+        "category": "database",
+        "category_name": "Veritabanları",
+        "importance": "preferred",
+        "evidence": "demonstrated"
+      }
+    ],
+    "weak": [
+      {
+        "id": "tensorflow",
+        "name": "TensorFlow / Keras",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ",
+        "importance": "required",
+        "evidence": "listed"
+      },
+      {
+        "id": "git",
+        "name": "Git & GitHub",
+        "category": "devops",
+        "category_name": "DevOps & bulut",
+        "importance": "preferred",
+        "evidence": "listed"
+      }
+    ],
+    "missing": [
+      {
+        "id": "llm",
+        "name": "LLM & üretken yapay zekâ",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ",
+        "importance": "preferred"
+      }
+    ],
+    "extra": [
+      {
+        "id": "pandas",
+        "name": "pandas / NumPy",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ"
+      },
+      {
+        "id": "data_viz",
+        "name": "Veri görselleştirme",
+        "category": "data",
+        "category_name": "Veri & yapay zekâ"
+      },
+      {
+        "id": "r",
+        "name": "R",
+        "category": "language",
+        "category_name": "Programlama dilleri"
+      }
+    ]
+  },
+  "similarity": 0.446,
+  "summary": null,
+  "recommendations": [
+    {
+      "type": "cv",
+      "priority": "medium",
+      "text": "TensorFlow / Keras becerisini somut gösterin: listelemişsiniz ama hiçbir proje/deneyimde kullanımı görünmüyor. Onunla ne geliştirdiğinizi anlatan bir madde ekleyin."
+    },
+    {
+      "type": "cv",
+      "priority": "medium",
+      "text": "Git & GitHub becerisini somut gösterin: listelemişsiniz ama hiçbir proje/deneyimde kullanımı görünmüyor. Onunla ne geliştirdiğinizi anlatan bir madde ekleyin."
+    },
+    {
+      "type": "cv",
+      "priority": "medium",
+      "text": "İlan İngilizce, CV'niz ise Türkçe. İlanın dilinde bir CV göndermeyi düşünün."
+    },
+    {
+      "type": "skill",
+      "priority": "low",
+      "text": "LLM & üretken yapay zekâ becerisini edinmeyi düşünün — ilanda artı olarak belirtilmiş. Bir LLM API'si ile küçük bir RAG uygulaması geliştirin."
+    },
+    {
+      "type": "cv",
+      "priority": "low",
+      "text": "Sahip olduğunuz beceriler için ilandaki ifadeleri kullanın; böylece ATS anahtar kelime filtreleri onları tanır."
+    }
+  ],
+  "roadmap": [
+    {
+      "title": "Kanıtlarınızı güçlendirin",
+      "timeframe": "1–3. haftalar",
+      "items": [
+        "TensorFlow / Keras becerisini somut gösterin: listelemişsiniz ama hiçbir proje/deneyimde kullanımı görünmüyor. Onunla ne geliştirdiğinizi anlatan bir madde ekleyin.",
+        "Git & GitHub becerisini somut gösterin: listelemişsiniz ama hiçbir proje/deneyimde kullanımı görünmüyor. Onunla ne geliştirdiğinizi anlatan bir madde ekleyin."
+      ]
+    },
+    {
+      "title": "Bir portföy projesiyle kanıtlayın",
+      "timeframe": "4–7. haftalar",
+      "items": [
+        "TensorFlow / Keras, Git & GitHub kullanan küçük, uçtan uca bir proje geliştirin; README ve ekran görüntüleriyle GitHub'da yayınlayın",
+        "CV'nizi yeni proje ve becerilerle güncelleyip bu analizi tekrar çalıştırın"
+      ]
+    },
+    {
+      "title": "Güçlendirin ve başvurun",
+      "timeframe": "8–9. haftalar",
+      "items": [
+        "Tercih sebebi becerileri keşfedin: LLM & üretken yapay zekâ",
+        "Bu ve benzeri pozisyonlara başvurun; mülakatlarda projenizi anlatmaya hazırlanın"
+      ]
+    }
+  ]
+}

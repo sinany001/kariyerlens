@@ -1,0 +1,30 @@
+Deniz Koç
+Computer Engineering Student — Cybersecurity
+deniz.koc@example.com | github.com/denizkoc | linkedin.com/in/denizkoc
+
+Summary
+Third-year student passionate about cybersecurity, networks and Linux systems.
+
+Education
+Hacettepe University — B.Sc. Computer Engineering, 2023 - 2027
+GPA: 3.12/4.00
+
+Experience
+IT Support Intern — SecureNet, 07/2025 - 08/2025
+- Monitored network traffic and analysed TCP/IP logs to detect 15 suspicious events.
+- Wrote Bash scripts to automate Linux server hardening.
+
+Projects
+Home Lab
+- Built a penetration testing lab with Kali Linux; documented OWASP Top 10 vulnerabilities on a test app.
+CTF Team
+- Member of the university CTF team; placed 3rd in a national competition.
+
+Skills
+Linux, Bash, Python, Networking, TCP/IP, Cybersecurity, OWASP, Wireshark, Git
+
+Certificates
+CompTIA Security+ (in progress), Cisco Networking Basics
+
+Languages
+English (B2)
